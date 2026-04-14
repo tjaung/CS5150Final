@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 332cfeda5a7f146cd97af4135f976ab9
+AssetOrigin:
+  serializedVersion: 1
+  productId: 332684
+  packageName: Magic AI Wingman
+  packageVersion: 1.1
+  assetPath: Assets/Magic AI Wingman/Scripts/Editor/WingmanFoldersEnsurer.cs
+  uploadId: 827780

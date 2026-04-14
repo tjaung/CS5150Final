@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f0d2fa0f000444772b792aa56d500019
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 332684
+  packageName: Magic AI Wingman
+  packageVersion: 1.1
+  assetPath: Assets/Magic AI Wingman/LLM_README.md
+  uploadId: 827780

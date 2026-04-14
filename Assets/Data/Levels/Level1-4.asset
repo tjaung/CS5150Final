@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97d926ffa94fd4729afbc131802e9994, type: 3}
+  m_Name: Level1-4
+  m_EditorClassIdentifier: Assembly-CSharp::Hamster.Levels.LevelConfig
+  levelName: level1-4
+  description: "World 1 \u2014 Level 1-4"
+  difficulty: 4
+  thumbnail: {fileID: 0}
+  levelPrefab: {fileID: 5501596988552893451, guid: 9f0cd18e68fcf489caeff159d1ca62ba, type: 3}
+  nextLevel: {fileID: 11400000, guid: aec86ec9f3b614395a67bfdf6b9a1295, type: 2}
+  previousLevel: {fileID: 11400000, guid: 763456e9743b042a1ae0a3790ec03bc2, type: 2}
+  isCompleted: 0

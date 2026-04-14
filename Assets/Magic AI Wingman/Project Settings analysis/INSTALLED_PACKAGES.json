@@ -1,0 +1,304 @@
+{
+    "packages": [
+        {
+            "name": "com.bezi.sidekick",
+            "displayName": "Bezi Plugin",
+            "version": "0.82.2",
+            "source": "Embedded"
+        },
+        {
+            "name": "com.unity.ai.navigation",
+            "displayName": "AI Navigation",
+            "version": "2.0.11",
+            "source": "Registry"
+        },
+        {
+            "name": "com.unity.collab-proxy",
+            "displayName": "Unity Version Control",
+            "version": "2.11.4",
+            "source": "Registry"
+        },
+        {
+            "name": "com.unity.ide.rider",
+            "displayName": "JetBrains Rider Editor",
+            "version": "3.0.39",
+            "source": "Registry"
+        },
+        {
+            "name": "com.unity.ide.visualstudio",
+            "displayName": "Visual Studio Editor",
+            "version": "2.0.27",
+            "source": "Registry"
+        },
+        {
+            "name": "com.unity.inputsystem",
+            "displayName": "Input System",
+            "version": "1.19.0",
+            "source": "Registry"
+        },
+        {
+            "name": "com.unity.modules.accessibility",
+            "displayName": "Accessibility",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.adaptiveperformance",
+            "displayName": "Adaptive Performance",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.ai",
+            "displayName": "AI",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.androidjni",
+            "displayName": "Android JNI",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.animation",
+            "displayName": "Animation",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.assetbundle",
+            "displayName": "Asset Bundle",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.audio",
+            "displayName": "Audio",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.cloth",
+            "displayName": "Cloth",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.director",
+            "displayName": "Director",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.imageconversion",
+            "displayName": "Image Conversion",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.imgui",
+            "displayName": "IMGUI",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.jsonserialize",
+            "displayName": "JSONSerialize",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.particlesystem",
+            "displayName": "Particle System",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.physics",
+            "displayName": "Physics",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.physics2d",
+            "displayName": "Physics 2D",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.screencapture",
+            "displayName": "Screen Capture",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.terrain",
+            "displayName": "Terrain",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.terrainphysics",
+            "displayName": "Terrain Physics",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.tilemap",
+            "displayName": "Tilemap",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.ui",
+            "displayName": "UI",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.uielements",
+            "displayName": "UIElements",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.umbra",
+            "displayName": "Umbra",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.unityanalytics",
+            "displayName": "Unity Analytics",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.unitywebrequest",
+            "displayName": "Unity Web Request",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.unitywebrequestassetbundle",
+            "displayName": "Unity Web Request Asset Bundle",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.unitywebrequestaudio",
+            "displayName": "Unity Web Request Audio",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.unitywebrequesttexture",
+            "displayName": "Unity Web Request Texture",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.unitywebrequestwww",
+            "displayName": "Unity Web Request WWW",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.vectorgraphics",
+            "displayName": "Vector Graphics",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.vehicles",
+            "displayName": "Vehicles",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.video",
+            "displayName": "Video",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.vr",
+            "displayName": "VR",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.wind",
+            "displayName": "Wind",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.modules.xr",
+            "displayName": "XR",
+            "version": "1.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.multiplayer.center",
+            "displayName": "Multiplayer Center",
+            "version": "1.0.1",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.render-pipelines.universal",
+            "displayName": "Universal Render Pipeline",
+            "version": "17.4.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.test-framework",
+            "displayName": "Test Framework",
+            "version": "1.6.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.timeline",
+            "displayName": "Timeline",
+            "version": "1.8.11",
+            "source": "Registry"
+        },
+        {
+            "name": "com.unity.ugui",
+            "displayName": "uGUI",
+            "version": "2.0.0",
+            "source": "BuiltIn"
+        },
+        {
+            "name": "com.unity.visualscripting",
+            "displayName": "Visual Scripting",
+            "version": "1.9.11",
+            "source": "Registry"
+        },
+        {
+            "name": "com.unity.xr-content.xr-sim-environments",
+            "displayName": "XR Simulation Environments",
+            "version": "2.1.1",
+            "source": "LocalTarball"
+        },
+        {
+            "name": "com.unity.xr.arcore",
+            "displayName": "Google ARCore XR Plugin",
+            "version": "6.4.2",
+            "source": "Registry"
+        },
+        {
+            "name": "com.unity.xr.arfoundation",
+            "displayName": "AR Foundation",
+            "version": "6.4.2",
+            "source": "Registry"
+        },
+        {
+            "name": "com.unity.xr.arkit",
+            "displayName": "Apple ARKit XR Plugin",
+            "version": "6.4.2",
+            "source": "Registry"
+        }
+    ]
+}

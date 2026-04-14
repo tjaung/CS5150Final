@@ -1,0 +1,155 @@
+MAGIC AI WINGMAN — PROJECT SETTINGS REPORT
+================================================================================
+Generated: 2026-04-09 00:11:18
+Unity: 6000.4.1f1
+
+
+CURRENT PLATFORM
+----------------------------------------
+Selected Build Target Group: Android
+Active Build Target: Android
+
+PLAYER SETTINGS
+----------------------------------------
+Company Name: DefaultCompany
+Product Name: Hamster
+Bundle Version: 0.1.0
+Default Screen Width: 1024
+Default Screen Height: 768
+Run In Background: True
+Full Screen Mode: FullScreenWindow
+Scripting Backend (Standalone): Mono2x
+Api Compatibility: NET_Standard_2_0
+Color Space: Linear
+Active Input Handling: Unknown
+Default Orientation: AutoRotation
+Target Frame Rate: -1
+Resizable Window: False
+Use Incremental GC: True
+
+QUALITY SETTINGS
+----------------------------------------
+Current Quality Level: PC
+ - 0: Mobile
+ - 1: PC
+VSync Count: 0
+Anti Aliasing: 0
+Realtime Reflection Probes: False
+Soft Particles: False
+
+GRAPHICS SETTINGS
+----------------------------------------
+Render Pipeline Asset: PC_RPAsset (UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset)
+Transparency Sort Mode: Default
+Lights Use Linear Intensity: True
+
+BUILD SETTINGS
+----------------------------------------
+Scenes in Build: 2
+ [0] ENABLED Assets/Scenes/SampleScene.unity
+ [1] ENABLED Assets/Scenes/MainMenu.unity
+
+SCRIPTING DEFINES
+----------------------------------------
+ iPhone: UNITY_XR_ARKIT_LOADER_ENABLED
+ iPhone: UNITY_XR_ARKIT_LOADER_ENABLED
+
+INPUT SETTINGS (Old Input Manager)
+----------------------------------------
+Active Input Handling: Unknown
+
+TIME SETTINGS
+----------------------------------------
+Fixed Timestep: 0.01999999
+Maximum Allowed Timestep: 0.3333333
+Time Scale: 1
+
+PHYSICS SETTINGS
+----------------------------------------
+Default Material: N/A
+Gravity: (0.00, -9.81, 0.00)
+Solver Iterations: 6
+Solver Velocity Iterations: 1
+
+RENDER PIPELINE (URP/HDRP)
+----------------------------------------
+Pipeline Asset: PC_RPAsset (UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset)
+
+PLATFORM-SPECIFIC PLAYER SETTINGS
+----------------------------------------
+Unknown: appId=com.DefaultCompany.Hamster backend=Mono2x api=NET_Standard_2_0
+Standalone: appId=com.Unity-Technologies.com.unity.template.urp-blank backend=Mono2x api=NET_Standard_2_0
+iPhone: appId=com.Unity-Technologies.com.unity.template.urp-blank backend=IL2CPP api=NET_Standard_2_0
+iPhone: appId=com.Unity-Technologies.com.unity.template.urp-blank backend=IL2CPP api=NET_Standard_2_0
+Android: appId=com.UnityTechnologies.com.unity.template.urpblank backend=IL2CPP api=NET_Standard_2_0
+WebGL: appId=com.DefaultCompany.Hamster backend=IL2CPP api=NET_Standard_2_0
+Metro: appId=com.DefaultCompany.Hamster backend=IL2CPP api=NET_Standard_2_0
+Metro: appId=com.DefaultCompany.Hamster backend=IL2CPP api=NET_Standard_2_0
+PS4: appId=com.DefaultCompany.Hamster backend=IL2CPP api=NET_Standard_2_0
+XboxOne: appId=com.DefaultCompany.Hamster backend=IL2CPP api=NET_Standard_2_0
+tvOS: appId=com.DefaultCompany.Hamster backend=IL2CPP api=NET_Standard_2_0
+Switch: appId=com.DefaultCompany.Hamster backend=IL2CPP api=NET_Standard_2_0
+LinuxHeadlessSimulation: appId=com.DefaultCompany.Hamster backend=Mono2x api=NET_Standard_2_0
+LinuxHeadlessSimulation: appId=com.DefaultCompany.Hamster backend=Mono2x api=NET_Standard_2_0
+GameCoreXboxSeries: appId=com.DefaultCompany.Hamster backend=IL2CPP api=NET_Standard_2_0
+GameCoreXboxSeries: appId=com.DefaultCompany.Hamster backend=IL2CPP api=NET_Standard_2_0
+GameCoreXboxOne: appId=com.DefaultCompany.Hamster backend=IL2CPP api=NET_Standard_2_0
+PS5: appId=com.DefaultCompany.Hamster backend=IL2CPP api=NET_Standard_2_0
+EmbeddedLinux: appId=com.DefaultCompany.Hamster backend=IL2CPP api=NET_Standard_2_0
+QNX: appId=com.DefaultCompany.Hamster backend=IL2CPP api=NET_Standard_2_0
+VisionOS: appId=com.DefaultCompany.Hamster backend=IL2CPP api=NET_Standard_2_0
+Switch2: appId=com.DefaultCompany.Hamster backend=IL2CPP api=NET_Standard_2_0
+Kepler: appId=com.DefaultCompany.Hamster backend=IL2CPP api=NET_Standard_2_0
+
+PACKAGES
+----------------------------------------
+ - com.bezi.sidekick @ 0.82.2
+ - com.unity.ai.navigation @ 2.0.11
+ - com.unity.collab-proxy @ 2.11.4
+ - com.unity.ide.rider @ 3.0.39
+ - com.unity.ide.visualstudio @ 2.0.27
+ - com.unity.inputsystem @ 1.19.0
+ - com.unity.modules.accessibility @ 1.0.0
+ - com.unity.modules.adaptiveperformance @ 1.0.0
+ - com.unity.modules.ai @ 1.0.0
+ - com.unity.modules.androidjni @ 1.0.0
+ - com.unity.modules.animation @ 1.0.0
+ - com.unity.modules.assetbundle @ 1.0.0
+ - com.unity.modules.audio @ 1.0.0
+ - com.unity.modules.cloth @ 1.0.0
+ - com.unity.modules.director @ 1.0.0
+ - com.unity.modules.imageconversion @ 1.0.0
+ - com.unity.modules.imgui @ 1.0.0
+ - com.unity.modules.jsonserialize @ 1.0.0
+ - com.unity.modules.particlesystem @ 1.0.0
+ - com.unity.modules.physics @ 1.0.0
+ - com.unity.modules.physics2d @ 1.0.0
+ - com.unity.modules.screencapture @ 1.0.0
+ - com.unity.modules.terrain @ 1.0.0
+ - com.unity.modules.terrainphysics @ 1.0.0
+ - com.unity.modules.tilemap @ 1.0.0
+ - com.unity.modules.ui @ 1.0.0
+ - com.unity.modules.uielements @ 1.0.0
+ - com.unity.modules.umbra @ 1.0.0
+ - com.unity.modules.unityanalytics @ 1.0.0
+ - com.unity.modules.unitywebrequest @ 1.0.0
+ - com.unity.modules.unitywebrequestassetbundle @ 1.0.0
+ - com.unity.modules.unitywebrequestaudio @ 1.0.0
+ - com.unity.modules.unitywebrequesttexture @ 1.0.0
+ - com.unity.modules.unitywebrequestwww @ 1.0.0
+ - com.unity.modules.vectorgraphics @ 1.0.0
+ - com.unity.modules.vehicles @ 1.0.0
+ - com.unity.modules.video @ 1.0.0
+ - com.unity.modules.vr @ 1.0.0
+ - com.unity.modules.wind @ 1.0.0
+ - com.unity.modules.xr @ 1.0.0
+ - com.unity.multiplayer.center @ 1.0.1
+ - com.unity.render-pipelines.universal @ 17.4.0
+ - com.unity.test-framework @ 1.6.0
+ - com.unity.timeline @ 1.8.11
+ - com.unity.ugui @ 2.0.0
+ - com.unity.visualscripting @ 1.9.11
+ - com.unity.xr-content.xr-sim-environments @ 2.1.1
+ - com.unity.xr.arcore @ 6.4.2
+ - com.unity.xr.arfoundation @ 6.4.2
+ - com.unity.xr.arkit @ 6.4.2

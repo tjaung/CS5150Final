@@ -1,0 +1,1134 @@
+{
+    "entries": [
+        {
+            "reportType": "prefab",
+            "name": "Airplane_Explosion_Particle",
+            "guid": "cf1075a1b4e2741aeb2a825679d4c720",
+            "assetPath": "Assets/AirplaneControllerwithShooting/MaterialsTextures/Particle/Airplane_Explosion_Particle.prefab",
+            "generatedAt": "2025-11-30T20:32:01.8204550+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Airplane_Explosion_Particle_cf1075a1b4e2741aeb2a825679d4c720.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Airplane_Explosion_Particle_cf1075a1b4e2741aeb2a825679d4c720.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Bullet_Muzzle",
+            "guid": "d329ee26ad05240af8c5f15495b44336",
+            "assetPath": "Assets/AirplaneControllerwithShooting/Prefabs/Bullets/Particles/Bullet_Muzzle.prefab",
+            "generatedAt": "2025-11-30T20:32:01.7339120+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Bullet_Muzzle_d329ee26ad05240af8c5f15495b44336.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Bullet_Muzzle_d329ee26ad05240af8c5f15495b44336.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "BulletDecalDirt",
+            "guid": "e5448bf09bf80c84683234d05d3ccf91",
+            "assetPath": "Assets/AvyAce/Epic Toon FX/Prefabs/Combat/Decals/Bullet Decal/BulletDecalDirt.prefab",
+            "generatedAt": "2025-11-30T20:32:01.7393860+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_BulletDecalDirt_e5448bf09bf80c84683234d05d3ccf91.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_BulletDecalDirt_e5448bf09bf80c84683234d05d3ccf91.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "ButtonIcon_Orange_JumpScale",
+            "guid": "e628c45b52c576f49bd3bb6c30b440cd",
+            "assetPath": "Assets/CleanFlatUI/Prefabs/Button/ButtonIcon/ButtonIcon_Orange_JumpScale.prefab",
+            "generatedAt": "2025-10-28T17:14:20.5142790+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ButtonIcon_Orange_JumpScale_e628c45b52c576f49bd3bb6c30b440cd.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ButtonIcon_Orange_JumpScale_e628c45b52c576f49bd3bb6c30b440cd.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "ButtonIconAuto_Orange_JumpScale",
+            "guid": "565686074a3b10841b8610f99635943b",
+            "assetPath": "Assets/CleanFlatUI/Prefabs/Button/ButtonIconAuto/ButtonIconAuto_Orange_JumpScale.prefab",
+            "generatedAt": "2025-11-13T21:24:50.4186200+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ButtonIconAuto_Orange_JumpScale_565686074a3b10841b8610f99635943b.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ButtonIconAuto_Orange_JumpScale_565686074a3b10841b8610f99635943b.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "ButtonPrefab",
+            "guid": "3c1f95e57b3e14d538dcb77a51ab4be5",
+            "assetPath": "Assets/AvyAce/Prefabs/UI/ButtonPrefab.prefab",
+            "generatedAt": "2025-11-13T21:24:47.8027980+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ButtonPrefab_3c1f95e57b3e14d538dcb77a51ab4be5.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ButtonPrefab_3c1f95e57b3e14d538dcb77a51ab4be5.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "CloudPersistence",
+            "guid": "2a3b77a3a5b6c4aa0a8515104de34a48",
+            "assetPath": "Assets/ARDK314_OnDevicePersistance/CloudPersistence.prefab",
+            "generatedAt": "2025-11-17T19:57:48.5921630+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_CloudPersistence_2a3b77a3a5b6c4aa0a8515104de34a48.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_CloudPersistence_2a3b77a3a5b6c4aa0a8515104de34a48.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Cosmetics_PreviewImage",
+            "guid": "2709ebea1891b49cdbce35ac0dc4b725",
+            "assetPath": "Assets/AvyAce/UI_Prefabs/Cosmetics_PreviewImage.prefab",
+            "generatedAt": "2025-11-13T21:24:50.8218010+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Cosmetics_PreviewImage_2709ebea1891b49cdbce35ac0dc4b725.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Cosmetics_PreviewImage_2709ebea1891b49cdbce35ac0dc4b725.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Default Anchor GameObject",
+            "guid": "18139525c249347a1b3ccbc9754ec500",
+            "assetPath": "Packages/com.nianticlabs.lightship/Assets/Prefabs/Default Anchor GameObject.prefab",
+            "generatedAt": "2025-11-23T15:38:07.0027980+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Default_Anchor_GameObject_18139525c249347a1b3ccbc9754ec500.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Default_Anchor_GameObject_18139525c249347a1b3ccbc9754ec500.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Easy_HealthPowerUpBox",
+            "guid": "ce3b0dedf13664f2bb503e97fd786e98",
+            "assetPath": "Assets/AvyAce/Prefabs/PowerUps/Easy_HealthPowerUpBox.prefab",
+            "generatedAt": "2025-11-23T15:38:07.2028820+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Easy_HealthPowerUpBox_ce3b0dedf13664f2bb503e97fd786e98.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Easy_HealthPowerUpBox_ce3b0dedf13664f2bb503e97fd786e98.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Easy_Highscore_Points_Notification",
+            "guid": "327f5b196f036421495617e7e9ca5b0a",
+            "assetPath": "Assets/AvyAce/UI_Prefabs/Easy_Highscore_Points_Notification.prefab",
+            "generatedAt": "2025-11-13T21:24:45.5185180+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Easy_Highscore_Points_Notification_327f5b196f036421495617e7e9ca5b0a.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Easy_Highscore_Points_Notification_327f5b196f036421495617e7e9ca5b0a.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Easy_NoIverheatPowerUpBox",
+            "guid": "455def60e7c664eefb6f53ad35557a19",
+            "assetPath": "Assets/AvyAce/Prefabs/PowerUps/Easy_NoIverheatPowerUpBox.prefab",
+            "generatedAt": "2025-11-23T15:38:07.2079660+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Easy_NoIverheatPowerUpBox_455def60e7c664eefb6f53ad35557a19.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Easy_NoIverheatPowerUpBox_455def60e7c664eefb6f53ad35557a19.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Easy_RandomPowerUpBox",
+            "guid": "4d4e7a11877ff45428a4a03d33846026",
+            "assetPath": "Assets/AvyAce/Prefabs/PowerUps/Easy_RandomPowerUpBox.prefab",
+            "generatedAt": "2025-11-23T15:38:07.1870320+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Easy_RandomPowerUpBox_4d4e7a11877ff45428a4a03d33846026.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Easy_RandomPowerUpBox_4d4e7a11877ff45428a4a03d33846026.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Easy_RoundFireRed",
+            "guid": "3939d1e67504248319ec1361995ee0a8",
+            "assetPath": "Assets/AvyAce/Prefabs/Easy_RoundFireRed.prefab",
+            "generatedAt": "2025-11-23T15:38:07.1610410+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Easy_RoundFireRed_3939d1e67504248319ec1361995ee0a8.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Easy_RoundFireRed_3939d1e67504248319ec1361995ee0a8.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Easy_ShieldPowerUpBox",
+            "guid": "626aaa5cbbc8244b990a90653004a5a8",
+            "assetPath": "Assets/AvyAce/Prefabs/PowerUps/Easy_ShieldPowerUpBox.prefab",
+            "generatedAt": "2025-11-23T15:38:07.1978670+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Easy_ShieldPowerUpBox_626aaa5cbbc8244b990a90653004a5a8.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Easy_ShieldPowerUpBox_626aaa5cbbc8244b990a90653004a5a8.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Easy_SpeedPowerUpBox",
+            "guid": "e3eb7c8053ac04b2482401ed7247c450",
+            "assetPath": "Assets/AvyAce/Prefabs/PowerUps/Easy_SpeedPowerUpBox.prefab",
+            "generatedAt": "2025-11-23T15:38:07.1926140+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Easy_SpeedPowerUpBox_e3eb7c8053ac04b2482401ed7247c450.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Easy_SpeedPowerUpBox_e3eb7c8053ac04b2482401ed7247c450.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "EasyBoost_1",
+            "guid": "f5f9d5f6739a845dc8ee1c059240978c",
+            "assetPath": "Assets/AvyAce/Cosmetics/Boosts/StandardBoost/EasyBoost_1.prefab",
+            "generatedAt": "2025-11-23T15:38:07.2481410+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EasyBoost_1_f5f9d5f6739a845dc8ee1c059240978c.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EasyBoost_1_f5f9d5f6739a845dc8ee1c059240978c.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "EasyBullet2",
+            "guid": "ecdbcb49fa937430698b6663f2c61bd9",
+            "assetPath": "Assets/AvyAce/Prefabs/Easy/EasyBullet2.prefab",
+            "generatedAt": "2025-11-23T15:38:07.2942220+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EasyBullet2_ecdbcb49fa937430698b6663f2c61bd9.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EasyBullet2_ecdbcb49fa937430698b6663f2c61bd9.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "EasyFlamer",
+            "guid": "77c08541e292d48c2af612d467a2e49e",
+            "assetPath": "Assets/AvyAce/Prefabs/Easy/EasyFlamer.prefab",
+            "generatedAt": "2025-10-30T19:16:17.7660740+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EasyFlamer_77c08541e292d48c2af612d467a2e49e.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EasyFlamer_77c08541e292d48c2af612d467a2e49e.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "EasyParent_OrbObject",
+            "guid": "a6d8b37338c5c4eb191d49a4730dd713",
+            "assetPath": "Assets/AvyAce/Prefabs/Easy/EasyParent_OrbObject.prefab",
+            "generatedAt": "2025-11-23T15:38:07.2677210+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EasyParent_OrbObject_a6d8b37338c5c4eb191d49a4730dd713.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EasyParent_OrbObject_a6d8b37338c5c4eb191d49a4730dd713.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "EasyPortalBlue",
+            "guid": "9206a2b31a5004d4ab95a9605cc3f471",
+            "assetPath": "Assets/AvyAce/Prefabs/Easy/EasyParticleEffects/EasyPortalBlue.prefab",
+            "generatedAt": "2025-11-23T15:38:07.2765690+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EasyPortalBlue_9206a2b31a5004d4ab95a9605cc3f471.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EasyPortalBlue_9206a2b31a5004d4ab95a9605cc3f471.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "EasyPortalGold",
+            "guid": "b15c9af3445ba41cbb4bea746b87edcd",
+            "assetPath": "Assets/AvyAce/Prefabs/Easy/EasyParticleEffects/EasyPortalGold.prefab",
+            "generatedAt": "2025-11-23T15:38:07.2697660+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EasyPortalGold_b15c9af3445ba41cbb4bea746b87edcd.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EasyPortalGold_b15c9af3445ba41cbb4bea746b87edcd.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "EasyPortalRed",
+            "guid": "66137f32468d14f1aa4421425fa329bf",
+            "assetPath": "Assets/AvyAce/Prefabs/Easy/EasyParticleEffects/EasyPortalRed.prefab",
+            "generatedAt": "2025-11-23T15:38:07.2830290+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EasyPortalRed_66137f32468d14f1aa4421425fa329bf.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EasyPortalRed_66137f32468d14f1aa4421425fa329bf.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "EasySceneLoader",
+            "guid": "31d986430aa9b46f18e21998701e43fc",
+            "assetPath": "Assets/AvyAce/Prefabs/EasySceneLoader.prefab",
+            "generatedAt": "2025-11-23T15:38:07.0251380+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EasySceneLoader_31d986430aa9b46f18e21998701e43fc.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EasySceneLoader_31d986430aa9b46f18e21998701e43fc.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "EasyScreenPointer",
+            "guid": "01f46bd03a215493b9bd7e9da1bf9129",
+            "assetPath": "Assets/AvyAce/Prefabs/Easy/EasyScreenPointer.prefab",
+            "generatedAt": "2025-11-23T15:38:07.0072580+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EasyScreenPointer_01f46bd03a215493b9bd7e9da1bf9129.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EasyScreenPointer_01f46bd03a215493b9bd7e9da1bf9129.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "EasyScreenPointerPortal",
+            "guid": "6cbc8dd176ead45d48e2002aaa7e9d7d",
+            "assetPath": "Assets/AvyAce/Prefabs/Easy/EasyScreenPointerPortal.prefab",
+            "generatedAt": "2025-11-23T15:38:07.0098400+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EasyScreenPointerPortal_6cbc8dd176ead45d48e2002aaa7e9d7d.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EasyScreenPointerPortal_6cbc8dd176ead45d48e2002aaa7e9d7d.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "EnemyBullet",
+            "guid": "76a5f46c9f7b74f8fadaee57a09c0f69",
+            "assetPath": "Assets/AirplaneControllerwithShooting/Prefabs/Bullets/EnemyBullet.prefab",
+            "generatedAt": "2025-11-30T20:32:01.7015700+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EnemyBullet_76a5f46c9f7b74f8fadaee57a09c0f69.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_EnemyBullet_76a5f46c9f7b74f8fadaee57a09c0f69.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "ExplosionFireballFire",
+            "guid": "efbb5885d3e1446d7b1d9ca7330c30b2",
+            "assetPath": "Assets/AvyAce/Prefabs/ExplosionFireballFire.prefab",
+            "generatedAt": "2025-11-30T20:32:01.8410780+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ExplosionFireballFire_efbb5885d3e1446d7b1d9ca7330c30b2.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ExplosionFireballFire_efbb5885d3e1446d7b1d9ca7330c30b2.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "ExplosionFireballSoftFire",
+            "guid": "0f22b44ec7df41a49adb3c3269118434",
+            "assetPath": "Assets/AvyAce/Epic Toon FX/Prefabs/Combat/Explosions/FireballSoftExplosion/ExplosionFireballSoftFire.prefab",
+            "generatedAt": "2025-11-30T20:32:01.8303790+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ExplosionFireballSoftFire_0f22b44ec7df41a49adb3c3269118434.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ExplosionFireballSoftFire_0f22b44ec7df41a49adb3c3269118434.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "ExplosionNovaBlue",
+            "guid": "ef697b4cb271b7642af97a1a70394631",
+            "assetPath": "Assets/AvyAce/Epic Toon FX/Prefabs/Combat/Explosions/NovaExplosion/ExplosionNovaBlue.prefab",
+            "generatedAt": "2025-11-23T15:38:07.1766220+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ExplosionNovaBlue_ef697b4cb271b7642af97a1a70394631.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ExplosionNovaBlue_ef697b4cb271b7642af97a1a70394631.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "ExplosionRoundBlue",
+            "guid": "4dbaeaca9d7e967419f27723f2718287",
+            "assetPath": "Assets/AvyAce/Epic Toon FX/Prefabs/Combat/Explosions/RoundExplosion/ExplosionRoundBlue.prefab",
+            "generatedAt": "2025-11-23T15:38:07.1674330+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ExplosionRoundBlue_4dbaeaca9d7e967419f27723f2718287.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ExplosionRoundBlue_4dbaeaca9d7e967419f27723f2718287.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "ExplosionRoundFire",
+            "guid": "69ba3648f70824741b4f378568567e18",
+            "assetPath": "Assets/AvyAce/Prefabs/Easy/ExplosionRoundFire.prefab",
+            "generatedAt": "2025-10-28T17:14:20.3762760+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ExplosionRoundFire_69ba3648f70824741b4f378568567e18.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ExplosionRoundFire_69ba3648f70824741b4f378568567e18.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "GrenadeExplosionFire",
+            "guid": "a7c694f0877ea874fa57e033221095c3",
+            "assetPath": "Assets/AvyAce/Epic Toon FX/Prefabs/Combat/Explosions/GrenadeExplosion/GrenadeExplosionFire.prefab",
+            "generatedAt": "2025-11-30T20:32:01.6901870+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_GrenadeExplosionFire_a7c694f0877ea874fa57e033221095c3.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_GrenadeExplosionFire_a7c694f0877ea874fa57e033221095c3.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "HealStream2",
+            "guid": "de625fbb023d44d45ad5ff7c646e9dae",
+            "assetPath": "Assets/AvyAce/Epic Toon FX/Prefabs/Interactive/Healing/HealStream2.prefab",
+            "generatedAt": "2025-11-23T15:38:07.2577970+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_HealStream2_de625fbb023d44d45ad5ff7c646e9dae.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_HealStream2_de625fbb023d44d45ad5ff7c646e9dae.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "InputFieldRound_JumpLeft",
+            "guid": "6ba50881cf87b9d46b717009752a4b8d",
+            "assetPath": "Assets/CleanFlatUI/Prefabs/InputField/InputFieldRound/InputFieldRound_JumpLeft.prefab",
+            "generatedAt": "2025-11-13T21:24:48.9935940+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_InputFieldRound_JumpLeft_6ba50881cf87b9d46b717009752a4b8d.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_InputFieldRound_JumpLeft_6ba50881cf87b9d46b717009752a4b8d.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "ItemSparkleBurstRainbow",
+            "guid": "c8ff99f6715454aacb659daa698beda2",
+            "assetPath": "Assets/AvyAce/Prefabs/Easy/EasyParticleEffects/ItemSparkleBurstRainbow.prefab",
+            "generatedAt": "2025-11-23T15:38:07.2898840+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ItemSparkleBurstRainbow_c8ff99f6715454aacb659daa698beda2.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ItemSparkleBurstRainbow_c8ff99f6715454aacb659daa698beda2.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "LevelupCylinderGreen",
+            "guid": "0e2234a0ab9d74545b52fbbd775e5c02",
+            "assetPath": "Assets/AvyAce/Prefabs/LevelupCylinderGreen.prefab",
+            "generatedAt": "2025-11-30T20:32:01.7099850+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_LevelupCylinderGreen_0e2234a0ab9d74545b52fbbd775e5c02.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_LevelupCylinderGreen_0e2234a0ab9d74545b52fbbd775e5c02.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "LifePlaceHolder",
+            "guid": "d8ab20993e7fb440290a3f25926c5d7f",
+            "assetPath": "Assets/AvyAce/Prefabs/Rewards/LifePlaceHolder.prefab",
+            "generatedAt": "2025-10-15T20:14:40.7047180+02:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_LifePlaceHolder_d8ab20993e7fb440290a3f25926c5d7f.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_LifePlaceHolder_d8ab20993e7fb440290a3f25926c5d7f.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "MagicShieldBlue",
+            "guid": "831c85159903ac84399ac3c3e1d5c5ad",
+            "assetPath": "Assets/AvyAce/Epic Toon FX/Prefabs/Combat/Magic/Shield/MagicShieldBlue.prefab",
+            "generatedAt": "2025-11-23T15:38:07.2534530+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_MagicShieldBlue_831c85159903ac84399ac3c3e1d5c5ad.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_MagicShieldBlue_831c85159903ac84399ac3c3e1d5c5ad.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "NukeConeExplosionFire",
+            "guid": "9eb3b1a11c610cd418079f132e291197",
+            "assetPath": "Assets/AvyAce/Epic Toon FX/Prefabs/Combat/Explosions/NukeConeExplosion/NukeConeExplosionFire.prefab",
+            "generatedAt": "2025-11-30T20:32:01.7457550+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_NukeConeExplosionFire_9eb3b1a11c610cd418079f132e291197.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_NukeConeExplosionFire_9eb3b1a11c610cd418079f132e291197.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Plane1",
+            "guid": "a49c0320b57dd4c4b9ff6ae3ecf03710",
+            "assetPath": "Assets/AvyAce/Prefabs/Planes/PlaneConfigurations/Plane1/Plane1.prefab",
+            "generatedAt": "2025-10-28T17:14:20.4862460+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Plane1_a49c0320b57dd4c4b9ff6ae3ecf03710.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Plane1_a49c0320b57dd4c4b9ff6ae3ecf03710.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Plane1_Easy",
+            "guid": "b295edfd649c94ee59672a303e1bf9d4",
+            "assetPath": "Assets/AvyAce/Prefabs/Planes/PlaneConfigurations/Plane1/Plane1_Easy.prefab",
+            "generatedAt": "2025-11-23T15:38:07.3008310+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Plane1_Easy_b295edfd649c94ee59672a303e1bf9d4.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Plane1_Easy_b295edfd649c94ee59672a303e1bf9d4.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Plane2",
+            "guid": "a2934207e3cff4ad9acb1cf9d37912a3",
+            "assetPath": "Assets/AvyAce/Prefabs/Planes/PlaneConfigurations/Plane2/Plane2.prefab",
+            "generatedAt": "2025-10-28T17:14:20.4941950+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Plane2_a2934207e3cff4ad9acb1cf9d37912a3.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Plane2_a2934207e3cff4ad9acb1cf9d37912a3.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Plane2_Easy",
+            "guid": "1b74dd90384b64b2699bdcf2e2011f7a",
+            "assetPath": "Assets/AvyAce/Prefabs/Planes/PlaneConfigurations/Plane2/Plane2_Easy.prefab",
+            "generatedAt": "2025-11-23T15:38:07.3346270+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Plane2_Easy_1b74dd90384b64b2699bdcf2e2011f7a.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Plane2_Easy_1b74dd90384b64b2699bdcf2e2011f7a.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Plane3",
+            "guid": "26c1091b4621740f380ef8e06df950ee",
+            "assetPath": "Assets/AvyAce/Prefabs/Planes/PlaneConfigurations/Plane3.prefab",
+            "generatedAt": "2025-10-28T17:14:20.5008940+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Plane3_26c1091b4621740f380ef8e06df950ee.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Plane3_26c1091b4621740f380ef8e06df950ee.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Plane4",
+            "guid": "fb25b171af1e14dda9f7627444b331f2",
+            "assetPath": "Assets/AvyAce/Prefabs/Planes/PlaneConfigurations/Plane4/Plane4.prefab",
+            "generatedAt": "2025-10-28T17:14:20.5041970+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Plane4_fb25b171af1e14dda9f7627444b331f2.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Plane4_fb25b171af1e14dda9f7627444b331f2.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Plane4_Easy",
+            "guid": "59f514186da09433e81603db2ec996b1",
+            "assetPath": "Assets/AvyAce/Prefabs/Planes/PlaneConfigurations/Plane4/Plane4_Easy.prefab",
+            "generatedAt": "2025-11-04T12:06:19.6483680+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Plane4_Easy_59f514186da09433e81603db2ec996b1.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Plane4_Easy_59f514186da09433e81603db2ec996b1.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Plane5_Easy",
+            "guid": "15b4194026f294a80ac42a5436be6dfc",
+            "assetPath": "Assets/AvyAce/Prefabs/Planes/PlaneConfigurations/Plane5/Crocodile/Plane5_Easy.prefab",
+            "generatedAt": "2025-11-04T12:06:19.6850280+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Plane5_Easy_15b4194026f294a80ac42a5436be6dfc.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Plane5_Easy_15b4194026f294a80ac42a5436be6dfc.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Plane6_Easy",
+            "guid": "8b584215e8ade4eac87a2f01c6b5224a",
+            "assetPath": "Assets/AvyAce/Prefabs/Planes/PlaneConfigurations/Plane6/Plane6_Easy.prefab",
+            "generatedAt": "2025-11-04T12:06:19.7188860+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Plane6_Easy_8b584215e8ade4eac87a2f01c6b5224a.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Plane6_Easy_8b584215e8ade4eac87a2f01c6b5224a.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "PlaneSelector (1)",
+            "guid": "68f2871ce673c404bb7baee70fb91455",
+            "assetPath": "Assets/AvyAce/Prefabs/PlaneSelector (1).prefab",
+            "generatedAt": "2025-11-23T15:37:49.3521670+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_PlaneSelector_(1)_68f2871ce673c404bb7baee70fb91455.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_PlaneSelector_(1)_68f2871ce673c404bb7baee70fb91455.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Player_Plane",
+            "guid": "bd3409ae573b0483a9d896747e9bf2b3",
+            "assetPath": "Assets/AvyAce/Prefabs/Planes/Playerplane/Old/Player_Plane.prefab",
+            "generatedAt": "2025-11-30T20:32:01.7596730+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Player_Plane_bd3409ae573b0483a9d896747e9bf2b3.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Player_Plane_bd3409ae573b0483a9d896747e9bf2b3.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "PowerUp_Button_Particle_Indicator",
+            "guid": "8c453db485f5e4cdc921fa5c2d2466df",
+            "assetPath": "Assets/AvyAce/Prefabs/PowerUps/PowerUp_Button_Particle_Indicator.prefab",
+            "generatedAt": "2025-11-23T15:38:07.2131160+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_PowerUp_Button_Particle_Indicator_8c453db485f5e4cdc921fa5c2d2466df.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_PowerUp_Button_Particle_Indicator_8c453db485f5e4cdc921fa5c2d2466df.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "ProgressBar_Round",
+            "guid": "9c145597edc343546a86fd7991c9b7ef",
+            "assetPath": "Assets/CleanFlatUI/Prefabs/ProgressBar/ProgressBar/ProgressBar_Round.prefab",
+            "generatedAt": "2025-11-23T15:38:07.0123710+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ProgressBar_Round_9c145597edc343546a86fd7991c9b7ef.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ProgressBar_Round_9c145597edc343546a86fd7991c9b7ef.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Projectile",
+            "guid": "db080674001e04599bd7cbbae2cbafb6",
+            "assetPath": "Assets/AvyAce/Prefabs/Planes/Gun_Configs/Projectile.prefab",
+            "generatedAt": "2025-11-30T20:32:01.7175840+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Projectile_db080674001e04599bd7cbbae2cbafb6.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Projectile_db080674001e04599bd7cbbae2cbafb6.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Pumpkin",
+            "guid": "e532945e283cca7478582f8a1880fdc7",
+            "assetPath": "Assets/LowPolyFoodLite/Prefabs/Pumpkin.prefab",
+            "generatedAt": "2025-10-11T20:36:45.1417730+02:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Pumpkin_e532945e283cca7478582f8a1880fdc7.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Pumpkin_e532945e283cca7478582f8a1880fdc7.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Pumpkin",
+            "guid": "d6dfb248dd97c402f8cef847fe67ea74",
+            "assetPath": "Assets/AvyAce/Cosmetics/Accesoires/Prefabs/Top/Pumpkins/Pumpkin.prefab",
+            "generatedAt": "2025-10-11T20:54:24.5249090+02:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Pumpkin_d6dfb248dd97c402f8cef847fe67ea74.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Pumpkin_d6dfb248dd97c402f8cef847fe67ea74.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "PumpkinParent",
+            "guid": "25482dad0f14e402b97d3d1ebf36f6fb",
+            "assetPath": "Assets/AvyAce/Cosmetics/Accesoires/Prefabs/Top/Pumpkins/PumpkinParent.prefab",
+            "generatedAt": "2025-10-11T20:54:33.3054420+02:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_PumpkinParent_25482dad0f14e402b97d3d1ebf36f6fb.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_PumpkinParent_25482dad0f14e402b97d3d1ebf36f6fb.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "RectObjectHorizontal",
+            "guid": "7ee57b61c589f4cc48e777fee9545f1a",
+            "assetPath": "Assets/AvyAce/Prefabs/ObjectDetection/RectObjectHorizontal.prefab",
+            "generatedAt": "2025-10-30T19:16:17.7337290+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_RectObjectHorizontal_7ee57b61c589f4cc48e777fee9545f1a.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_RectObjectHorizontal_7ee57b61c589f4cc48e777fee9545f1a.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "RectObjectVertical",
+            "guid": "f0a14847b21994a27a0fcce3641abd1d",
+            "assetPath": "Assets/AvyAce/Prefabs/ObjectDetection/RectObjectVertical.prefab",
+            "generatedAt": "2025-11-23T15:38:07.1565690+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_RectObjectVertical_f0a14847b21994a27a0fcce3641abd1d.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_RectObjectVertical_f0a14847b21994a27a0fcce3641abd1d.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "RectObjTest",
+            "guid": "93e846620aaa4425baed257fa9208afe",
+            "assetPath": "Assets/AvyAce/Prefabs/ObjectDetection/RectObjTest.prefab",
+            "generatedAt": "2025-09-28T15:30:37.3228530+02:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_RectObjTest_93e846620aaa4425baed257fa9208afe.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_RectObjTest_93e846620aaa4425baed257fa9208afe.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "SimpleUIButton",
+            "guid": "62738c3bbdc3742709e4cafd6bf1bb99",
+            "assetPath": "Assets/AvyAce/UI_Prefabs/SimpleUIButton.prefab",
+            "generatedAt": "2025-11-23T15:38:07.1378290+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_SimpleUIButton_62738c3bbdc3742709e4cafd6bf1bb99.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_SimpleUIButton_62738c3bbdc3742709e4cafd6bf1bb99.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "SimpleUIButton_Square",
+            "guid": "e31cab5295e3f451582d2c9f6fcb8827",
+            "assetPath": "Assets/AvyAce/UI_Prefabs/SimpleUIButton_Square.prefab",
+            "generatedAt": "2025-11-23T15:38:07.1474030+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_SimpleUIButton_Square_e31cab5295e3f451582d2c9f6fcb8827.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_SimpleUIButton_Square_e31cab5295e3f451582d2c9f6fcb8827.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "SliderBasic_Simple",
+            "guid": "ccb05abfadf2adb40913f92c0327f4fc",
+            "assetPath": "Assets/CleanFlatUI/Prefabs/Slider/SliderBasic/SliderBasic_Simple.prefab",
+            "generatedAt": "2025-11-13T21:24:47.7863000+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_SliderBasic_Simple_ccb05abfadf2adb40913f92c0327f4fc.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_SliderBasic_Simple_ccb05abfadf2adb40913f92c0327f4fc.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "SliderRound_Glow",
+            "guid": "4a9c952c4d613ec45b88e222adb7068e",
+            "assetPath": "Assets/CleanFlatUI/Prefabs/Slider/SliderRound/SliderRound_Glow.prefab",
+            "generatedAt": "2025-11-13T21:24:50.6385870+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_SliderRound_Glow_4a9c952c4d613ec45b88e222adb7068e.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_SliderRound_Glow_4a9c952c4d613ec45b88e222adb7068e.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "SnowStorm",
+            "guid": "f425f9c3a9f10c14e95822bcab0e646d",
+            "assetPath": "Assets/AvyAce/Epic Toon FX/Prefabs/Environment/Weather/Snow/SnowStorm.prefab",
+            "generatedAt": "2025-11-23T15:38:07.2625170+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_SnowStorm_f425f9c3a9f10c14e95822bcab0e646d.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_SnowStorm_f425f9c3a9f10c14e95822bcab0e646d.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "SoftFireTrail",
+            "guid": "d73f7a91a479b470aa38e33e149cd7c8",
+            "assetPath": "Assets/AvyAce/Prefabs/SoftFireTrail.prefab",
+            "generatedAt": "2025-11-30T20:32:01.8147030+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_SoftFireTrail_d73f7a91a479b470aa38e33e149cd7c8.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_SoftFireTrail_d73f7a91a479b470aa38e33e149cd7c8.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "StarFogFlowBlue",
+            "guid": "abaf482952f2743a7b14d7ec51ab046b",
+            "assetPath": "Assets/AvyAce/Prefabs/PowerUps/ParticleIndicator/StarFogFlowBlue.prefab",
+            "generatedAt": "2025-11-23T15:38:07.2239970+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_StarFogFlowBlue_abaf482952f2743a7b14d7ec51ab046b.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_StarFogFlowBlue_abaf482952f2743a7b14d7ec51ab046b.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "StarFogFlowGreen",
+            "guid": "2e65be56c6b5f4dab97fc8372b21ef78",
+            "assetPath": "Assets/AvyAce/Prefabs/PowerUps/ParticleIndicator/StarFogFlowGreen.prefab",
+            "generatedAt": "2025-11-23T15:38:07.2289020+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_StarFogFlowGreen_2e65be56c6b5f4dab97fc8372b21ef78.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_StarFogFlowGreen_2e65be56c6b5f4dab97fc8372b21ef78.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "StarFogFlowRed",
+            "guid": "05a008000a454454d88841fdef2362e8",
+            "assetPath": "Assets/AvyAce/Prefabs/PowerUps/ParticleIndicator/StarFogFlowRed.prefab",
+            "generatedAt": "2025-11-23T15:38:07.2337900+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_StarFogFlowRed_05a008000a454454d88841fdef2362e8.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_StarFogFlowRed_05a008000a454454d88841fdef2362e8.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "StarFogFlowYellow",
+            "guid": "261eee69302fa4922a046d15a27d9044",
+            "assetPath": "Assets/AvyAce/Prefabs/PowerUps/ParticleIndicator/StarFogFlowYellow.prefab",
+            "generatedAt": "2025-11-23T15:38:07.2415780+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_StarFogFlowYellow_261eee69302fa4922a046d15a27d9044.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_StarFogFlowYellow_261eee69302fa4922a046d15a27d9044.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "StarStream",
+            "guid": "bdfc2e8cc9f84144793e5547753ada5a",
+            "assetPath": "Assets/AvyAce/Epic Toon FX/Prefabs/Interactive/Stars/StarStream.prefab",
+            "generatedAt": "2025-09-28T17:43:41.9446610+02:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_StarStream_bdfc2e8cc9f84144793e5547753ada5a.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_StarStream_bdfc2e8cc9f84144793e5547753ada5a.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "TabViewLine_FillExpand",
+            "guid": "59fd49c1c4a1f294eb95d8b1f9535882",
+            "assetPath": "Assets/CleanFlatUI/Prefabs/TabView/TabViewLine/TabViewLine_FillExpand.prefab",
+            "generatedAt": "2025-11-13T21:24:50.4238070+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_TabViewLine_FillExpand_59fd49c1c4a1f294eb95d8b1f9535882.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_TabViewLine_FillExpand_59fd49c1c4a1f294eb95d8b1f9535882.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "Tank1_Blue",
+            "guid": "02d8d61efd6f57f47b847a55f2a9bff4",
+            "assetPath": "Assets/CartoonArmyUniverse/Prefabs/Vehicles/Tank/Tank1_Blue.prefab",
+            "generatedAt": "2025-11-30T20:32:01.6420530+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Tank1_Blue_02d8d61efd6f57f47b847a55f2a9bff4.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_Tank1_Blue_02d8d61efd6f57f47b847a55f2a9bff4.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "ToastContentFitterBasic_Simple",
+            "guid": "6d4e6ef429a14214488a6be4a725b7b1",
+            "assetPath": "Assets/CleanFlatUI/Prefabs/Toast/ToastContentFitterBasic/ToastContentFitterBasic_Simple.prefab",
+            "generatedAt": "2025-10-28T16:24:21.4671990+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ToastContentFitterBasic_Simple_6d4e6ef429a14214488a6be4a725b7b1.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_ToastContentFitterBasic_Simple_6d4e6ef429a14214488a6be4a725b7b1.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "UI_EasyLiveFeedbackText",
+            "guid": "dad35e34de9734d89b04a7e3e65cbf21",
+            "assetPath": "Assets/AvyAce/Prefabs/Easy/UI_Prefabs/UI_EasyLiveFeedbackText.prefab",
+            "generatedAt": "2025-11-23T15:38:07.3668560+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_UI_EasyLiveFeedbackText_dad35e34de9734d89b04a7e3e65cbf21.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_UI_EasyLiveFeedbackText_dad35e34de9734d89b04a7e3e65cbf21.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "UI_PopUpNotification",
+            "guid": "5a20ccb8243cd432a875b8f6dc076e43",
+            "assetPath": "Assets/AvyAce/UI_Prefabs/UI_PopUpNotification.prefab",
+            "generatedAt": "2025-11-23T15:37:49.3310010+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_UI_PopUpNotification_5a20ccb8243cd432a875b8f6dc076e43.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_UI_PopUpNotification_5a20ccb8243cd432a875b8f6dc076e43.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "UIName Prefab",
+            "guid": "99c73cb5cea8440a78de3fdcdfbe1f80",
+            "assetPath": "Assets/AvyAce/Prefabs/ScoreUIObject/UIName Prefab.prefab",
+            "generatedAt": "2025-11-13T21:24:45.3782430+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_UIName_Prefab_99c73cb5cea8440a78de3fdcdfbe1f80.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_UIName_Prefab_99c73cb5cea8440a78de3fdcdfbe1f80.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "WarPlane_1",
+            "guid": "0ba916dfdba8db447b92f8ab72b1c973",
+            "assetPath": "Assets/VisionarySpaces/CuteAirplanes/Prefabs/WarPlane_1.prefab",
+            "generatedAt": "2025-11-13T21:24:49.0204780+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_WarPlane_1_0ba916dfdba8db447b92f8ab72b1c973.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_WarPlane_1_0ba916dfdba8db447b92f8ab72b1c973.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "WindlinesSpeedy",
+            "guid": "f683447c6570076418716c53d120168a",
+            "assetPath": "Assets/AvyAce/Epic Toon FX/Prefabs/Environment/Weather/Wind & Leaves/WindlinesSpeedy.prefab",
+            "generatedAt": "2025-11-23T15:37:49.6907210+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_WindlinesSpeedy_f683447c6570076418716c53d120168a.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_WindlinesSpeedy_f683447c6570076418716c53d120168a.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "prefab",
+            "name": "WindowDragRound",
+            "guid": "22cfcd809f18d69469bbf046bf09f9d7",
+            "assetPath": "Assets/CleanFlatUI/Prefabs/Window/WindowDrag/WindowDragRound.prefab",
+            "generatedAt": "2025-11-13T21:24:50.6333440+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_WindowDragRound_22cfcd809f18d69469bbf046bf09f9d7.json",
+            "textPath": "Assets/Magic AI Wingman/Prefab Analysis/PREFAB_ANALYSIS_WindowDragRound_22cfcd809f18d69469bbf046bf09f9d7.txt",
+            "trigger": "manual"
+        },
+        {
+            "reportType": "scene",
+            "name": "3D TestScene",
+            "guid": "8db33fc59be6045a3ba9a533641d178c",
+            "assetPath": "Assets/AvyAce/Scenes/Old/3D TestScene.unity",
+            "generatedAt": "2025-11-30T20:32:01.6408030+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_3D_TestScene.json",
+            "textPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_3D_TestScene.txt",
+            "trigger": "manual-editor"
+        },
+        {
+            "reportType": "scene",
+            "name": "Easy_FightScene",
+            "guid": "b24220b5c544b4dd4a06986b5193d038",
+            "assetPath": "Assets/AvyAce/Scenes/Easy_FightScene.unity",
+            "generatedAt": "2025-11-23T15:38:07.0023560+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_Easy_FightScene.json",
+            "textPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_Easy_FightScene.txt",
+            "trigger": "manual-editor"
+        },
+        {
+            "reportType": "scene",
+            "name": "Easy_HighscoreScene",
+            "guid": "f9a1f3d8277304a9cb2759605015f9a4",
+            "assetPath": "Assets/AvyAce/Scenes/Easy_HighscoreScene.unity",
+            "generatedAt": "2025-11-13T21:24:45.3552500+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_Easy_HighscoreScene.json",
+            "textPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_Easy_HighscoreScene.txt",
+            "trigger": "manual-editor"
+        },
+        {
+            "reportType": "scene",
+            "name": "Easy_MainMenu",
+            "guid": "f0d23a9b35aad471faf6bb83a06c91e2",
+            "assetPath": "Assets/AvyAce/Scenes/Easy_MainMenu.unity",
+            "generatedAt": "2025-11-23T15:37:49.2918580+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_Easy_MainMenu.json",
+            "textPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_Easy_MainMenu.txt",
+            "trigger": "manual-editor"
+        },
+        {
+            "reportType": "scene",
+            "name": "Easy_PlaneSelector",
+            "guid": "097f81a7904ae4ce8a81f04bb24593b2",
+            "assetPath": "Assets/AvyAce/Scenes/Easy_PlaneSelector.unity",
+            "generatedAt": "2025-11-13T21:24:50.3969070+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_Easy_PlaneSelector.json",
+            "textPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_Easy_PlaneSelector.txt",
+            "trigger": "manual-editor"
+        },
+        {
+            "reportType": "scene",
+            "name": "Easy_PlayerSettings",
+            "guid": "31ab459ab2da1405fb40bb2e2e66e2d3",
+            "assetPath": "Assets/AvyAce/Scenes/Easy_PlayerSettings.unity",
+            "generatedAt": "2025-11-13T21:24:47.7855580+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_Easy_PlayerSettings.json",
+            "textPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_Easy_PlayerSettings.txt",
+            "trigger": "manual-editor"
+        },
+        {
+            "reportType": "scene",
+            "name": "Easy_SelectPlayerAmount",
+            "guid": "e0fbee818a0d44b96a8d12b5a0db9b9f",
+            "assetPath": "Assets/AvyAce/Scenes/Easy_SelectPlayerAmount.unity",
+            "generatedAt": "2025-11-13T21:24:48.9801550+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_Easy_SelectPlayerAmount.json",
+            "textPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_Easy_SelectPlayerAmount.txt",
+            "trigger": "manual-editor"
+        },
+        {
+            "reportType": "scene",
+            "name": "FightScene_PlaneSelector",
+            "guid": "9a17d4015ee7747a2886b6f1a654619c",
+            "assetPath": "Assets/AvyAce/Scenes/FightScene_PlaneSelector.unity",
+            "generatedAt": "2025-10-28T17:14:20.2229400+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_FightScene_PlaneSelector.json",
+            "textPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_FightScene_PlaneSelector.txt",
+            "trigger": "manual-editor"
+        },
+        {
+            "reportType": "scene",
+            "name": "ObjectDetectionIsolatedTesting",
+            "guid": "da3c3ada6587d46b7adbe9461fff676f",
+            "assetPath": "Assets/AvyAce/Scenes/ObjectDetectionIsolatedTesting.unity",
+            "generatedAt": "2025-09-28T15:30:37.3186260+02:00",
+            "jsonPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_ObjectDetectionIsolatedTesting.json",
+            "textPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_ObjectDetectionIsolatedTesting.txt",
+            "trigger": "manual-editor"
+        },
+        {
+            "reportType": "scene",
+            "name": "SampleScene",
+            "guid": "9fc0d4010bbf28b4594072e72b8655ab",
+            "assetPath": "Assets/Scenes/SampleScene.unity",
+            "generatedAt": "2025-11-10T19:48:53.9789150+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_SampleScene.json",
+            "textPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_SampleScene.txt",
+            "trigger": "manual-editor"
+        },
+        {
+            "reportType": "scene",
+            "name": "TestARScene",
+            "guid": "6578b8136faba465fbc3c7d19f004529",
+            "assetPath": "Assets/AvyAce/Scenes/TestARScene.unity",
+            "generatedAt": "2025-10-14T10:07:59.6414430+02:00",
+            "jsonPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_TestARScene.json",
+            "textPath": "Assets/Magic AI Wingman/Scene Analysis/SCENE_ANALYSIS_TestARScene.txt",
+            "trigger": "manual-editor"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "Broom",
+            "guid": "7e4b553273bf4486c94f0fff2ddb1541",
+            "assetPath": "Assets/AvyAce/Cosmetics/Accesoires/Broom.asset",
+            "generatedAt": "2025-11-23T15:38:07.3444730+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Broom_7e4b553273bf4486c94f0fff2ddb1541.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Broom_7e4b553273bf4486c94f0fff2ddb1541.txt",
+            "trigger": "dependency"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "CosmeticsRegistry",
+            "guid": "1af552614b5634a329d07e16ddff1f20",
+            "assetPath": "Assets/AvyAce/Cosmetics/Registry/CosmeticsRegistry.asset",
+            "generatedAt": "2025-11-23T15:38:07.3403980+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_CosmeticsRegistry_1af552614b5634a329d07e16ddff1f20.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_CosmeticsRegistry_1af552614b5634a329d07e16ddff1f20.txt",
+            "trigger": "prefab"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "Flamer1",
+            "guid": "1e18576c77aab418a8cb1f0ea48339d2",
+            "assetPath": "Assets/AvyAce/Cosmetics/Projectile/Flamer/Flamer1.asset",
+            "generatedAt": "2025-11-23T15:38:07.3534540+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Flamer1_1e18576c77aab418a8cb1f0ea48339d2.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Flamer1_1e18576c77aab418a8cb1f0ea48339d2.txt",
+            "trigger": "dependency"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "GuitarSpeaker_Head",
+            "guid": "5a711410b57f4453aae5eb4aedcc7405",
+            "assetPath": "Assets/AvyAce/Cosmetics/Accesoires/GuitarSpeaker_Head.asset",
+            "generatedAt": "2025-11-23T15:38:07.3459290+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_GuitarSpeaker_Head_5a711410b57f4453aae5eb4aedcc7405.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_GuitarSpeaker_Head_5a711410b57f4453aae5eb4aedcc7405.txt",
+            "trigger": "dependency"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "ImpactAudioData",
+            "guid": "9e61ec52568de49b6a81d644d8aeda9b",
+            "assetPath": "Assets/AvyAce/Sounds/ImpactAudioData.asset",
+            "generatedAt": "2025-11-23T15:38:07.1350640+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_ImpactAudioData_9e61ec52568de49b6a81d644d8aeda9b.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_ImpactAudioData_9e61ec52568de49b6a81d644d8aeda9b.txt",
+            "trigger": "scene"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "MagicEnergyExplosion",
+            "guid": "f707ec20aa0214c42be2b9ebd81a47a3",
+            "assetPath": "Assets/AvyAce/Cosmetics/Bullet Hits/MagicEnergyExplosion.asset",
+            "generatedAt": "2025-11-23T15:38:07.3487680+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_MagicEnergyExplosion_f707ec20aa0214c42be2b9ebd81a47a3.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_MagicEnergyExplosion_f707ec20aa0214c42be2b9ebd81a47a3.txt",
+            "trigger": "dependency"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "MusicAudioData",
+            "guid": "8d9ef99e94c3c4781bdcdc13d1f671e3",
+            "assetPath": "Assets/AvyAce/Sounds/MusicAudioData.asset",
+            "generatedAt": "2025-11-23T15:38:07.1297860+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_MusicAudioData_8d9ef99e94c3c4781bdcdc13d1f671e3.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_MusicAudioData_8d9ef99e94c3c4781bdcdc13d1f671e3.txt",
+            "trigger": "scene"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "OrbAudioData",
+            "guid": "49b9958a28547402eacddcbdbf731546",
+            "assetPath": "Assets/AvyAce/Sounds/OrbAudioData.asset",
+            "generatedAt": "2025-11-23T15:38:07.1362640+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_OrbAudioData_49b9958a28547402eacddcbdbf731546.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_OrbAudioData_49b9958a28547402eacddcbdbf731546.txt",
+            "trigger": "scene"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "Plane1Config",
+            "guid": "2a8c629bd65174463b9a2c36ffda0fdb",
+            "assetPath": "Assets/AvyAce/Prefabs/Planes/PlaneConfigurations/Plane1/Plane1Config.asset",
+            "generatedAt": "2025-11-30T20:32:01.8384470+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Plane1Config_2a8c629bd65174463b9a2c36ffda0fdb.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Plane1Config_2a8c629bd65174463b9a2c36ffda0fdb.txt",
+            "trigger": "scene"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "Plane1DefinitionCosmetics",
+            "guid": "519c79645e05141f2b9281518866bfc8",
+            "assetPath": "Assets/AvyAce/Cosmetics/PlaneDefinitions/Plane1DefinitionCosmetics.asset",
+            "generatedAt": "2025-11-13T21:24:50.7986010+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Plane1DefinitionCosmetics_519c79645e05141f2b9281518866bfc8.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Plane1DefinitionCosmetics_519c79645e05141f2b9281518866bfc8.txt",
+            "trigger": "scene"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "Plane2Config",
+            "guid": "c0fd02e7ede0743ec89207dd0c126e63",
+            "assetPath": "Assets/AvyAce/Prefabs/Planes/PlaneConfigurations/Plane2/Plane2Config.asset",
+            "generatedAt": "2025-10-28T17:14:20.4995340+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Plane2Config_c0fd02e7ede0743ec89207dd0c126e63.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Plane2Config_c0fd02e7ede0743ec89207dd0c126e63.txt",
+            "trigger": "scene"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "Plane4Config",
+            "guid": "e2d3ed2f884ec4348b19c811008e1499",
+            "assetPath": "Assets/AvyAce/Prefabs/Planes/PlaneConfigurations/Plane4/Plane4Config.asset",
+            "generatedAt": "2025-10-28T17:14:20.5087710+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Plane4Config_e2d3ed2f884ec4348b19c811008e1499.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Plane4Config_e2d3ed2f884ec4348b19c811008e1499.txt",
+            "trigger": "scene"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "PlaneAudioData",
+            "guid": "045004b791afa417da49dfa8b21bbce8",
+            "assetPath": "Assets/AvyAce/Sounds/PlaneAudioData.asset",
+            "generatedAt": "2025-11-23T15:38:07.1311040+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_PlaneAudioData_045004b791afa417da49dfa8b21bbce8.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_PlaneAudioData_045004b791afa417da49dfa8b21bbce8.txt",
+            "trigger": "scene"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "PowerUpAudioData",
+            "guid": "577461870960b4b16b4f881f37a66c94",
+            "assetPath": "Assets/AvyAce/Sounds/PowerUpAudioData.asset",
+            "generatedAt": "2025-11-23T15:38:07.1337570+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_PowerUpAudioData_577461870960b4b16b4f881f37a66c94.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_PowerUpAudioData_577461870960b4b16b4f881f37a66c94.txt",
+            "trigger": "scene"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "Pumpkin",
+            "guid": "35299519c631548a5ad284e9bf39e035",
+            "assetPath": "Assets/AvyAce/Cosmetics/Accesoires/Pumpkin.asset",
+            "generatedAt": "2025-11-23T15:38:07.3520240+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Pumpkin_35299519c631548a5ad284e9bf39e035.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Pumpkin_35299519c631548a5ad284e9bf39e035.txt",
+            "trigger": "dependency"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "Skin_plane1_Blue",
+            "guid": "882d8a0fae47e4cc4a73586cd0af3ba6",
+            "assetPath": "Assets/AvyAce/Cosmetics/Skins/Plane1/Colors/Skin_plane1_Blue.asset",
+            "generatedAt": "2025-11-23T15:38:07.3404970+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Skin_plane1_Blue_882d8a0fae47e4cc4a73586cd0af3ba6.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Skin_plane1_Blue_882d8a0fae47e4cc4a73586cd0af3ba6.txt",
+            "trigger": "dependency"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "Skin_plane1_Pink",
+            "guid": "024f0d5a0f2114838b194fc23ddf2f03",
+            "assetPath": "Assets/AvyAce/Cosmetics/Skins/Plane1/Colors/Skin_plane1_Pink.asset",
+            "generatedAt": "2025-11-23T15:38:07.3417480+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Skin_plane1_Pink_024f0d5a0f2114838b194fc23ddf2f03.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Skin_plane1_Pink_024f0d5a0f2114838b194fc23ddf2f03.txt",
+            "trigger": "dependency"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "Skin_plane1_Red",
+            "guid": "bcb662696be554309a50bd139f3091e1",
+            "assetPath": "Assets/AvyAce/Cosmetics/Skins/Plane1/Colors/Skin_plane1_Red.asset",
+            "generatedAt": "2025-11-23T15:38:07.3430580+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Skin_plane1_Red_bcb662696be554309a50bd139f3091e1.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Skin_plane1_Red_bcb662696be554309a50bd139f3091e1.txt",
+            "trigger": "dependency"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "StandardBoost",
+            "guid": "d92931bbeb08546a59587af71f53225e",
+            "assetPath": "Assets/AvyAce/Cosmetics/Boosts/StandardBoost/StandardBoost.asset",
+            "generatedAt": "2025-11-23T15:38:07.3506340+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_StandardBoost_d92931bbeb08546a59587af71f53225e.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_StandardBoost_d92931bbeb08546a59587af71f53225e.txt",
+            "trigger": "dependency"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "UIAudioData",
+            "guid": "214b47be1b102431f984fc65585b33b6",
+            "assetPath": "Assets/AvyAce/Sounds/UIAudioData.asset",
+            "generatedAt": "2025-11-23T15:37:49.7063090+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_UIAudioData_214b47be1b102431f984fc65585b33b6.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_UIAudioData_214b47be1b102431f984fc65585b33b6.txt",
+            "trigger": "scene"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "WeaponAudioData",
+            "guid": "1ffa0a065c80c430aa7f7398f07e13f2",
+            "assetPath": "Assets/AvyAce/Sounds/WeaponAudioData.asset",
+            "generatedAt": "2025-11-23T15:38:07.1324470+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_WeaponAudioData_1ffa0a065c80c430aa7f7398f07e13f2.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_WeaponAudioData_1ffa0a065c80c430aa7f7398f07e13f2.txt",
+            "trigger": "scene"
+        },
+        {
+            "reportType": "scriptable",
+            "name": "Witch_Hat",
+            "guid": "3aeac91fd97194009b46f7400e71073c",
+            "assetPath": "Assets/AvyAce/Cosmetics/Accesoires/Witch_Hat.asset",
+            "generatedAt": "2025-11-23T15:38:07.3473590+01:00",
+            "jsonPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Witch_Hat_3aeac91fd97194009b46f7400e71073c.json",
+            "textPath": "Assets/Magic AI Wingman/ScriptableObject Analysis/SCRIPTABLE_ANALYSIS_Witch_Hat_3aeac91fd97194009b46f7400e71073c.txt",
+            "trigger": "dependency"
+        }
+    ]
+}

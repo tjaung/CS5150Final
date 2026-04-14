@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 1cb03840e59524bd2aa79246e7379a91
+AssetOrigin:
+  serializedVersion: 1
+  productId: 332684
+  packageName: Magic AI Wingman
+  packageVersion: 1.1
+  assetPath: Assets/Magic AI Wingman/Scripts/Editor/MagicWingmanAgentAPI.cs
+  uploadId: 827780
